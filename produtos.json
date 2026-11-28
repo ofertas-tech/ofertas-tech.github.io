@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 40,
+      "item_id": "MLB4268042659",
+      "nome": "Parafusadeira Furadeira De Impacto The Black",
+      "preco": "R$ 139,90",
+      "desconto": "46%",
+      "link": "https://meli.la/2V3VPzP",
+      "imagem": "img/40.jpg",
+      "data": "28/11/2026"
+    },
+    {
       "numero": 39,
       "item_id": "MLB7390928972",
       "nome": "Monitor Portátil Gamer Bettdow de 15.6\" Full HD",
