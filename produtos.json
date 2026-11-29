@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 46,
+      "item_id": "MLB6646855370",
+      "nome": "Cadeira Gamer Lancer Preta e Branca Healer",
+      "preco": "R$ 386,10",
+      "desconto": "57%",
+      "link": "https://meli.la/2t1ditR",
+      "imagem": "img/46.jpg",
+      "data": "29/11/2026"
+    },
+    {
       "numero": 45,
       "item_id": "MLB6773319210",
       "nome": "Power Bank 10000 mah Turbo 22.5w Carregador",
