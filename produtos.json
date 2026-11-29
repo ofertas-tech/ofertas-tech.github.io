@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 42,
+      "item_id": "MLB4408183622",
+      "nome": "Fone de Ouvido Headphone AIWA HP-02-B Bluetooth",
+      "preco": "R$ 113,05 no Pix",
+      "desconto": "71%",
+      "link": "https://meli.la/297sQLq",
+      "imagem": "img/42.jpg",
+      "data": "29/11/2026"
+    },
+    {
       "numero": 41,
       "item_id": "MLB6632973702",
       "nome": "Carrinho Recarregável Controle Remoto Acrobata",
