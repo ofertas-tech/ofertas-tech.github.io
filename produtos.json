@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 45,
+      "item_id": "MLB6773319210",
+      "nome": "Power Bank 10000 mah Turbo 22.5w Carregador",
+      "preco": "R$ 65,53",
+      "desconto": "52%",
+      "link": "https://meli.la/25hV4vn",
+      "imagem": "img/45.jpg",
+      "data": "29/11/2026"
+    },
+    {
       "numero": 44,
       "item_id": "MLB5477252251",
       "nome": "Mouse Gamer Sem Fio Fire Phoenix 24000dpi",
