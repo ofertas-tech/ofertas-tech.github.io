@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 44,
+      "item_id": "MLB5477252251",
+      "nome": "Mouse Gamer Sem Fio Fire Phoenix 24000dpi",
+      "preco": "R$ 97,86",
+      "desconto": "43%",
+      "link": "https://meli.la/2Jp7cuv",
+      "imagem": "img/44.jpg",
+      "data": "29/11/2026"
+    },
+    {
       "numero": 43,
       "item_id": "MLB6663443062",
       "nome": "Relógio Smartwatch Fb041 Gps Alexa 5m/ip68 Preto",
