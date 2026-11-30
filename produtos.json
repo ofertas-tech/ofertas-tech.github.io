@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 50,
+      "item_id": "MLB4248865607",
+      "nome": "Parafusadeira Furadeira De Impacto A Bateria 21V",
+      "preco": "R$ 99,90",
+      "desconto": "61%",
+      "link": "https://meli.la/1R4G2LM",
+      "imagem": "img/50.jpg",
+      "data": "30/11/2026"
+    },
+    {
       "numero": 49,
       "item_id": "MLB7291715848",
       "nome": "Monitor 20 Polegadas C/ Som E Câmera Integrados,",
