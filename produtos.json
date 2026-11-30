@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 48,
+      "item_id": "MLB4443112343",
+      "nome": "Fone de Ouvido Gamer In-ear Vellon TWS Bluetooth",
+      "preco": "R$ 38,90",
+      "desconto": "50%",
+      "link": "https://meli.la/2xbXPTz",
+      "imagem": "img/48.jpg",
+      "data": "30/11/2026"
+    },
+    {
       "numero": 47,
       "item_id": "MLB4987215461",
       "nome": "Fone de Ouvido Bluetooth Philco Extreme PFO09P",
