@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 51,
+      "item_id": "MLB7412778880",
+      "nome": "Microfone Lapela Redondo Sem Fio Tipo-C Duplo",
+      "preco": "R$ 49,99",
+      "desconto": "43%",
+      "link": "https://meli.la/1C38gPf",
+      "imagem": "img/51.jpg",
+      "data": "30/11/2026"
+    },
+    {
       "numero": 50,
       "item_id": "MLB4248865607",
       "nome": "Parafusadeira Furadeira De Impacto A Bateria 21V",
