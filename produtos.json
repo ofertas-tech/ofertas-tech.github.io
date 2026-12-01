@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 54,
+      "item_id": "MLB4065566063",
+      "nome": "2 Lanterna Tatica Recarregável Luz Forte",
+      "preco": "R$ 73,97",
+      "desconto": "16%",
+      "link": "https://meli.la/2hdVWYx",
+      "imagem": "img/54.jpg",
+      "data": "01/12/2026"
+    },
+    {
       "numero": 53,
       "item_id": "MLB6074879184",
       "nome": "Projetor HY320 390 ANSI Full HD WiFi 6 4K",
