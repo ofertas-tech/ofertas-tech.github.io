@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 55,
+      "item_id": "MLB4654352193",
+      "nome": "Speaker Philco Connection Bluetooth V.5.3 50w",
+      "preco": "R$ 129",
+      "desconto": "74%",
+      "link": "https://meli.la/1R1qaGg",
+      "imagem": "img/55.jpg",
+      "data": "01/12/2026"
+    },
+    {
       "numero": 54,
       "item_id": "MLB4065566063",
       "nome": "2 Lanterna Tatica Recarregável Luz Forte",
