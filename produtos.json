@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 53,
+      "item_id": "MLB6074879184",
+      "nome": "Projetor HY320 390 ANSI Full HD WiFi 6 4K",
+      "preco": "R$ 216,93",
+      "desconto": "38%",
+      "link": "https://meli.la/24KwcsR",
+      "imagem": "img/53.jpg",
+      "data": "01/12/2026"
+    },
+    {
       "numero": 52,
       "item_id": "MLB6650587864",
       "nome": "Hd Ssd 240gb Sata 3.0 Kingston A400 500mb/s",
