@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 52,
+      "item_id": "MLB6650587864",
+      "nome": "Hd Ssd 240gb Sata 3.0 Kingston A400 500mb/s",
+      "preco": "R$ 348",
+      "desconto": "36%",
+      "link": "https://meli.la/2JHpTWE",
+      "imagem": "img/52.jpg",
+      "data": "30/11/2026"
+    },
+    {
       "numero": 51,
       "item_id": "MLB7412778880",
       "nome": "Microfone Lapela Redondo Sem Fio Tipo-C Duplo",
