@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 57,
+      "item_id": "MLB3374014858",
+      "nome": "Liquidificador Turbo, Mondial, 1100W - L-1100 BI",
+      "preco": "R$ 139,90",
+      "desconto": "47%",
+      "link": "https://meli.la/2t6kk1h",
+      "imagem": "img/57.jpg",
+      "data": "03/12/2026"
+    },
+    {
       "numero": 56,
       "item_id": "MLB6661913924",
       "nome": "Carrinho Robô Transformer De Controle Remoto Com",
