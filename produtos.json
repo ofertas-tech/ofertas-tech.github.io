@@ -1,16 +1,6 @@
 {
   "produtos": [
     {
-      "numero": 99,
-      "item_id": "MLB4818587639",
-      "nome": "Bicicleta Ergométrica Spinning Inércia 5kg",
-      "preco": "R$ 593,67 no Pix",
-      "desconto": "75%",
-      "link": "https://meli.la/1TnfmfM",
-      "imagem": "img/99.jpg",
-      "data": "03/12/2026"
-    },
-    {
       "numero": 56,
       "item_id": "MLB6661913924",
       "nome": "Carrinho Robô Transformer De Controle Remoto Com",
