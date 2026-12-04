@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 58,
+      "item_id": "MLB5008270693",
+      "nome": "Smart TV Philco 60\" P60VIK 4K UHD LED Roku Dolby",
+      "preco": "R$ 2.649 no Pix",
+      "desconto": "47%",
+      "link": "https://meli.la/2LTBtU8",
+      "imagem": "img/58.jpg",
+      "data": "04/12/2026"
+    },
+    {
       "numero": 57,
       "item_id": "MLB3374014858",
       "nome": "Liquidificador Turbo, Mondial, 1100W - L-1100 BI",
