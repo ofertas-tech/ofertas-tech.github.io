@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 60,
+      "item_id": "MLB5609587427",
+      "nome": "Ar Condicionado Elgin Eco Inverter Iii 18000",
+      "preco": "R$ 3.030 no Pix",
+      "desconto": "55%",
+      "link": "https://meli.la/1s9RmdJ",
+      "imagem": "img/60.jpg",
+      "data": "06/12/2026"
+    },
+    {
       "numero": 59,
       "item_id": "MLB4061169889",
       "nome": "Robô Aspirador Amvox 3 Funções Asp 018 Black",
