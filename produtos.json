@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 61,
+      "item_id": "MLB6942336890",
+      "nome": "Honeywhale B20 Bicicleta Elétrica,",
+      "preco": "R$ 2.398",
+      "desconto": "48%",
+      "link": "https://meli.la/2tbo23g",
+      "imagem": "img/61.jpg",
+      "data": "07/12/2026"
+    },
+    {
       "numero": 60,
       "item_id": "MLB5609587427",
       "nome": "Ar Condicionado Elgin Eco Inverter Iii 18000",
