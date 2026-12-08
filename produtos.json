@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 62,
+      "item_id": "MLB4057050248",
+      "nome": "Creatina Monohidratada Max Titanium Sem Sabor",
+      "preco": "R$ 21,50",
+      "desconto": "70%",
+      "link": "https://meli.la/1DQ9bjG",
+      "imagem": "img/62.jpg",
+      "data": "08/12/2026"
+    },
+    {
       "numero": 61,
       "item_id": "MLB6942336890",
       "nome": "Honeywhale B20 Bicicleta Elétrica,",
