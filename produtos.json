@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 63,
+      "item_id": "MLB4671001438",
+      "nome": "Fritadeira sem óleo air fryer 4L Mondial 1500W",
+      "preco": "R$ 224,10 no Pix",
+      "desconto": "68%",
+      "link": "https://meli.la/1arsU2h",
+      "imagem": "img/63.jpg",
+      "data": "09/12/2026"
+    },
+    {
       "numero": 62,
       "item_id": "MLB4057050248",
       "nome": "Creatina Monohidratada Max Titanium Sem Sabor",
