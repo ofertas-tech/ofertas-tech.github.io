@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 65,
+      "item_id": "MLB4445400117",
+      "nome": "Air Fryer Dako 5 Litros Inox Digital 1700W",
+      "preco": "R$ 227,45",
+      "desconto": "62%",
+      "link": "https://meli.la/17psy8s",
+      "imagem": "img/65.jpg",
+      "data": "11/12/2026"
+    },
+    {
       "numero": 64,
       "item_id": "MLB6781917290",
       "nome": "Smartwatch Inteligente Relógio À Prova D'água",
