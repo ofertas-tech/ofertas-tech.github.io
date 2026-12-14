@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 72,
+      "item_id": "MLB4183208501",
+      "nome": "Hd Externo 2tb Seagate Expansion Portátil Usb",
+      "preco": "R$ 999,90",
+      "desconto": "36%",
+      "link": "https://meli.la/2jXNdfZ",
+      "imagem": "img/72.jpg",
+      "data": "14/12/2026"
+    },
+    {
       "numero": 71,
       "item_id": "MLB8003894894",
       "nome": "Bundle Nintendo Switch 2 + EA Sports FC 27",
