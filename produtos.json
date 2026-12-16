@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 75,
+      "item_id": "MLB5522928215",
+      "nome": "Teclado Magnético Gamer Abnt2 Lention Pulso68",
+      "preco": "R$ 226,57",
+      "desconto": "51%",
+      "link": "https://meli.la/2hN7oG4",
+      "imagem": "img/75.jpg",
+      "data": "16/12/2026"
+    },
+    {
       "numero": 74,
       "item_id": "MLB5452998316",
       "nome": "Smart TV 32WDSNMX 32'' HD LED",
