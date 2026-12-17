@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 77,
+      "item_id": "MLB5510224051",
+      "nome": "Fone De Ouvido Bluetooth Bateria de Longa",
+      "preco": "R$ 25,99",
+      "desconto": "62%",
+      "link": "https://meli.la/2McmdQs",
+      "imagem": "img/77.jpg",
+      "data": "17/12/2026"
+    },
+    {
       "numero": 76,
       "item_id": "MLB5431018375",
       "nome": "Amazon Kindle Colorsoft 16gb 2025 Leitor",
