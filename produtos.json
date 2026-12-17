@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 76,
+      "item_id": "MLB5431018375",
+      "nome": "Amazon Kindle Colorsoft 16gb 2025 Leitor",
+      "preco": "R$ 1.565",
+      "desconto": "41%",
+      "link": "https://meli.la/1Q8KEpX",
+      "imagem": "img/76.jpg",
+      "data": "17/12/2026"
+    },
+    {
       "numero": 75,
       "item_id": "MLB5522928215",
       "nome": "Teclado Magnético Gamer Abnt2 Lention Pulso68",
