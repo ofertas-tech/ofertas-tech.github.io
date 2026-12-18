@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 78,
+      "item_id": "MLB5611396157",
+      "nome": "Placa De Vídeo Gigabyte Rtx 5070 Eagle Oc Sff",
+      "preco": "R$ 7.599",
+      "desconto": "34%",
+      "link": "https://meli.la/2JW9Pyo",
+      "imagem": "img/78.jpg",
+      "data": "18/12/2026"
+    },
+    {
       "numero": 77,
       "item_id": "MLB5510224051",
       "nome": "Fone De Ouvido Bluetooth Bateria de Longa",
