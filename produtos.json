@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 81,
+      "item_id": "MLB5067062561",
+      "nome": "Caixa De Som Bluetooth Portátil 6,5 3000mah",
+      "preco": "R$ 257,99",
+      "desconto": "67%",
+      "link": "https://meli.la/1vdpoo3",
+      "imagem": "img/81.jpg",
+      "data": "19/12/2026"
+    },
+    {
       "numero": 80,
       "item_id": "MLB8159511836",
       "nome": "Notebook com processador Intel N95, Windows 11",
