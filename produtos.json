@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 80,
+      "item_id": "MLB8159511836",
+      "nome": "Notebook com processador Intel N95, Windows 11",
+      "preco": "R$ 2.399",
+      "desconto": "22%",
+      "link": "https://meli.la/1BamC9C",
+      "imagem": "img/80.jpg",
+      "data": "19/12/2026"
+    },
+    {
       "numero": 79,
       "item_id": "MLB5564108831",
       "nome": "Impressora 3d Anycubic Kobra X Multicolor Ace",
