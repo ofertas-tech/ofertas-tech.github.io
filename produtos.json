@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 83,
+      "item_id": "MLB5139751013",
+      "nome": "Xiaomi Redmi Note 15 Global 256gb 8gb+4 Ram",
+      "preco": "R$ 1.899",
+      "desconto": "50%",
+      "link": "https://meli.la/1Xs7qpV",
+      "imagem": "img/83.jpg",
+      "data": "20/12/2026"
+    },
+    {
       "numero": 82,
       "item_id": "MLB5642276511",
       "nome": "Controle Xbox Wireless Series X|s Carbon Black",
