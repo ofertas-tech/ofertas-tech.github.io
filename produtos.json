@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 87,
+      "item_id": "MLB7620339188",
+      "nome": "Tablet 10,1 Polegadas 128GB Com Teclado Mouse E",
+      "preco": "R$ 656,91 no Pix",
+      "desconto": "61%",
+      "link": "https://meli.la/2qjFzSj",
+      "imagem": "img/87.jpg",
+      "data": "22/12/2026"
+    },
+    {
       "numero": 86,
       "item_id": "MLB5437451267",
       "nome": "Disco Interno Ssd 2.5 Pol 120gb Sata 3.0",
