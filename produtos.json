@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 86,
+      "item_id": "MLB5437451267",
+      "nome": "Disco Interno Ssd 2.5 Pol 120gb Sata 3.0",
+      "preco": "R$ 140,99",
+      "desconto": "19%",
+      "link": "https://meli.la/2659gRB",
+      "imagem": "img/86.jpg",
+      "data": "22/12/2026"
+    },
+    {
       "numero": 85,
       "item_id": "MLB4345707909",
       "nome": "Console Nintendo Switch Neon + Mario Wonder + 3",
