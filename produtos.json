@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 88,
+      "item_id": "MLB5711098481",
+      "nome": "Console PlayStation® 5 Slim Edição Digital 825",
+      "preco": "R$ 5.839",
+      "desconto": "27%",
+      "link": "https://meli.la/1j9grH8",
+      "imagem": "img/88.jpg",
+      "data": "23/12/2026"
+    },
+    {
       "numero": 87,
       "item_id": "MLB7620339188",
       "nome": "Tablet 10,1 Polegadas 128GB Com Teclado Mouse E",
