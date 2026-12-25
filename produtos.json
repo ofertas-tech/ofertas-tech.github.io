@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 93,
+      "item_id": "MLB8078498786",
+      "nome": "Placa De Vídeo Amd Radeon G-Rx580 8g",
+      "preco": "R$ 1.049",
+      "desconto": "47%",
+      "link": "https://meli.la/1yD5YGA",
+      "imagem": "img/93.jpg",
+      "data": "25/12/2026"
+    },
+    {
       "numero": 92,
       "item_id": "MLB6203531044",
       "nome": "Short Kindle Roxo Monarca Poliamida Donna",
