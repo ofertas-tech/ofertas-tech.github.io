@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 92,
+      "item_id": "MLB6203531044",
+      "nome": "Short Kindle Roxo Monarca Poliamida Donna",
+      "preco": "R$ 54,95",
+      "desconto": "50%",
+      "link": "https://meli.la/2QZKVvH",
+      "imagem": "img/92.jpg",
+      "data": "25/12/2026"
+    },
+    {
       "numero": 91,
       "item_id": "MLB4998555963",
       "nome": "Smart Tv Tcl 55 Polegadas Qled 4k T6c Wifi",
