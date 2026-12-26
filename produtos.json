@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 95,
+      "item_id": "MLB8054066746",
+      "nome": "Notebook ASUS Vivobook Go 15, AMD Athlon Silver",
+      "preco": "R$ 1.898 no Pix",
+      "desconto": "40%",
+      "link": "https://meli.la/122yyUk",
+      "imagem": "img/95.jpg",
+      "data": "26/12/2026"
+    },
+    {
       "numero": 94,
       "item_id": "MLB4369129267",
       "nome": "Teclado Mecânico 60% Vinik Anihi Red Switch RGB",
