@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 94,
+      "item_id": "MLB4369129267",
+      "nome": "Teclado Mecânico 60% Vinik Anihi Red Switch RGB",
+      "preco": "R$ 97,67",
+      "desconto": "51%",
+      "link": "https://meli.la/2jmPKJM",
+      "imagem": "img/94.jpg",
+      "data": "26/12/2026"
+    },
+    {
       "numero": 93,
       "item_id": "MLB8078498786",
       "nome": "Placa De Vídeo Amd Radeon G-Rx580 8g",
