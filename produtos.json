@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 97,
+      "item_id": "MLB5286786731",
+      "nome": "Controle Xbox Sem Fio Compatível Com Xbox Series",
+      "preco": "R$ 246,78",
+      "desconto": "46%",
+      "link": "https://meli.la/1Uhb4Pi",
+      "imagem": "img/97.jpg",
+      "data": "27/12/2026"
+    },
+    {
       "numero": 96,
       "item_id": "MLB6961868192",
       "nome": "Fone De Ouvido Bluetooth Sem Fio Tws Open Ear",
