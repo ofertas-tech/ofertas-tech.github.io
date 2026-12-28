@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 99,
+      "item_id": "MLB5060827449",
+      "nome": "Caixa De Som Portátil 600w Bluetooth Com Luz",
+      "preco": "R$ 280",
+      "desconto": "64%",
+      "link": "https://meli.la/2c7fXYA",
+      "imagem": "img/99.jpg",
+      "data": "28/12/2026"
+    },
+    {
       "numero": 98,
       "item_id": "MLB7770878416",
       "nome": "Celular Samsung Galaxy A57 5g 128gb, 8gb Ram,",
