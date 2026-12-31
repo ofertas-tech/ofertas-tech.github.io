@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 102,
+      "item_id": "MLB8014151804",
+      "nome": "Controle Gamesir T4 Nova Lite Sem Fio Para Pc",
+      "preco": "R$ 192",
+      "desconto": "35%",
+      "link": "https://meli.la/1LqmLA3",
+      "imagem": "img/102.jpg",
+      "data": "31/12/2026"
+    },
+    {
       "numero": 101,
       "item_id": "MLB8179064514",
       "nome": "Tablet Lenovo Tab 10.1¨ Wifi 5 64gb 4gb De Ram",
