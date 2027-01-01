@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 105,
+      "item_id": "MLB8003895916",
+      "nome": "Impressora 3d Creality K2 Fdm Multicolor Cfs",
+      "preco": "R$ 3.445",
+      "desconto": "64%",
+      "link": "https://meli.la/2UbVgsT",
+      "imagem": "img/105.jpg",
+      "data": "01/01/2027"
+    },
+    {
       "numero": 104,
       "item_id": "MLB3577643321",
       "nome": "Câmera de Segurança Inteligente Intelbras iM3 C",
