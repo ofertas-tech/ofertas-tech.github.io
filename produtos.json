@@ -1,6 +1,16 @@
 {
   "produtos": [
     {
+      "numero": 106,
+      "item_id": "MLB7650256854",
+      "nome": "Controle Sony Dualshock 4 Sem Fio para",
+      "preco": "R$ 139,99",
+      "desconto": "59%",
+      "link": "https://meli.la/25qYoBk",
+      "imagem": "img/106.jpg",
+      "data": "02/01/2027"
+    },
+    {
       "numero": 105,
       "item_id": "MLB8003895916",
       "nome": "Impressora 3d Creality K2 Fdm Multicolor Cfs",
